@@ -1,0 +1,22 @@
+*.swp
+package-lock.json
+__pycache__
+.pytest_cache
+.venv
+*.egg-info
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# IDE settings
+.vscode/
+.idea/
+
+# Q folder for security reviews and documentation
+Q/
+.bandit
+.kiro
+
+# Task tracking
+.q-task.md

@@ -1,0 +1,6 @@
+pytest==8.3.4
+pytest-cov==4.1.0
+moto==4.2.7
+aws-cdk-lib==2.178.2
+constructs>=10.0.0,<11.0.0
+psutil==7.0.0
